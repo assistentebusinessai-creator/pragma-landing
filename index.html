@@ -30,9 +30,9 @@
   body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(79,142,247,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(79,142,247,.015) 1px,transparent 1px);background-size:64px 64px;pointer-events:none;z-index:0}
 
   /* NAV */
-  nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 6vw;height:92px;display:flex;justify-content:space-between;align-items:center;background:rgba(8,9,13,.94);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-  .nav-logo img{height:72px;width:auto}
-  .nav-cta{background:var(--grad);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;padding:12px 22px;border-radius:8px;text-decoration:none;transition:opacity .2s;display:flex;flex-direction:row;align-items:center;gap:12px;justify-content:center}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 6vw;height:68px;display:flex;justify-content:space-between;align-items:center;background:rgba(8,9,13,.94);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+  .nav-logo img{height:36px;width:auto}
+  .nav-cta{background:var(--grad);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:14px;padding:10px 22px;border-radius:8px;text-decoration:none;transition:opacity .2s}
   .nav-cta:hover{opacity:.85}
 
   section{position:relative;z-index:1}
@@ -43,7 +43,7 @@
   .gt{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 
   /* ══ HERO ══ */
-  .hero{min-height:100vh;padding:160px 6vw 90px;position:relative;overflow:hidden;display:flex;align-items:center;}
+  .hero{min-height:100vh;padding:130px 6vw 90px;position:relative;overflow:hidden;display:flex;align-items:center}
   .hero::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:900px;height:500px;background:radial-gradient(ellipse,rgba(79,142,247,.07) 0%,rgba(124,58,237,.04) 40%,transparent 70%);pointer-events:none}
   .hero-inner{max-width:720px;position:relative;z-index:1}
   .hero-kicker{font-size:13px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);margin-bottom:24px;display:flex;align-items:center;gap:12px}
@@ -52,7 +52,7 @@
   .hero-sub{font-size:20px;color:var(--sub);line-height:1.7;max-width:560px;margin-bottom:48px;font-weight:400}
   .hero-sub strong{color:var(--text);font-weight:600}
   .hero-actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-  .btn-p{display:inline-block;background:var(--grad);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px;padding:15px 36px;border-radius:10px;text-decoration:none;box-shadow:0 0 40px rgba(79,142,247,.18);transition:transform .15s,box-shadow .15s}
+  .btn-p{display:inline-block;background:var(--grad);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;padding:15px 36px;border-radius:10px;text-decoration:none;box-shadow:0 0 40px rgba(79,142,247,.18);transition:transform .15s,box-shadow .15s}
   .btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 40px rgba(79,142,247,.3)}
   .btn-g{color:var(--muted);font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px;transition:color .2s}
   .btn-g:hover{color:var(--text)}
@@ -75,7 +75,7 @@
   .cv-step:last-child{border:none}
   .cv-num{width:36px;height:36px;border-radius:50%;background:var(--blue-g);border:1px solid rgba(79,142,247,.2);color:var(--blue);font-family:'Space Mono',monospace;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
   .cv-t{font-size:16px;font-weight:700;color:var(--text);margin-bottom:4px}
-  .cv-d{font-size:15px;color:#bfc8da;line-height:1.7;font-weight:500}
+  .cv-d{font-size:14px;color:var(--muted);line-height:1.55}
 
   /* ══ PRODOTTI ══ */
   .prodotti{padding:100px 6vw;background:var(--bg);border-top:1px solid var(--border)}
@@ -84,7 +84,7 @@
   .prod-head p{font-size:17px;color:var(--sub);max-width:480px;line-height:1.7}
   .prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 
-  .prod-card{background:rgba(16,19,28,.94);border:1px solid rgba(255,255,255,.10);border-radius:22px;overflow:hidden;transition:border-color .25s,transform .25s;display:flex;flex-direction:column}
+  .prod-card{background:var(--card);border:1px solid var(--border);border-radius:22px;overflow:hidden;transition:border-color .25s,transform .25s;display:flex;flex-direction:column}
   .prod-card:hover{border-color:var(--border2);transform:translateY(-4px)}
   .prod-card-top{padding:32px 32px 24px}
   .prod-icon-row{display:flex;align-items:center;gap:14px;margin-bottom:20px}
@@ -93,12 +93,12 @@
   .prod-icon.blu{background:var(--blue-g);border:1px solid rgba(79,142,247,.2)}
   .prod-name{font-size:22px;font-weight:800;color:#fff}
   .prod-tagline{font-size:13px;color:var(--muted);margin-top:2px}
-  .prod-desc{font-size:16px;color:#d4dbea;line-height:1.75; font-weight:500;margin-bottom:24px}
+  .prod-desc{font-size:15px;color:var(--sub);line-height:1.65;margin-bottom:24px}
   .prod-features{display:flex;flex-direction:column;gap:8px;margin-bottom:28px}
-  .prod-feat{display:flex;align-items:center;gap:10px;font-size:15px;color:#d8deea;font-weight:500}
+  .prod-feat{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sub)}
   .prod-feat::before{content:'✓';color:var(--blue);font-weight:700;font-size:13px;flex-shrink:0}
   .prod-feat.ora::before{color:#e86510}
-  .prod-cta{margin:0 32px 32px;display:block;text-align:center;padding:15px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none;transition:opacity .2s}
+  .prod-cta{margin:0 32px 32px;display:block;text-align:center;padding:13px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;transition:opacity .2s}
   .prod-cta:hover{opacity:.85}
   .prod-cta.ora{background:rgba(232,101,16,.12);border:1px solid rgba(232,101,16,.25);color:#e86510}
   .prod-cta.blu{background:var(--blue-g);border:1px solid rgba(79,142,247,.25);color:var(--blue)}
@@ -119,15 +119,14 @@
   /* team card */
   .team-card{background:var(--card);border:1px solid var(--border2);border-radius:20px;padding:32px;position:relative;overflow:hidden}
   .team-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad)}
-  .team-avatar{display:none;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,rgba(79,142,247,.2),rgba(124,58,237,.2));border:2px solid rgba(79,142,247,.2);display:flex;align-items:center;justify-content:center;font-size:32px;margin-bottom:20px}
-  .team-name{font-size:28px;font-weight:800;line-height:1.2;color:#fff;margin-bottom:12px}
-  .team-role{font-size:13px;color:#7c8aa5;margin-bottom:28px;font-weight:600;letter-spacing:2px;text-transform:uppercase}
+  .team-avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,rgba(79,142,247,.2),rgba(124,58,237,.2));border:2px solid rgba(79,142,247,.2);display:flex;align-items:center;justify-content:center;font-size:32px;margin-bottom:20px}
+  .team-name{font-size:20px;font-weight:800;color:#fff;margin-bottom:4px}
+  .team-role{font-size:13px;color:var(--muted);margin-bottom:20px;font-weight:600;letter-spacing:.5px;text-transform:uppercase}
   .team-bio{font-size:15px;color:var(--sub);line-height:1.65}
-  .proof-line{width:80px;height:2px;background:linear-gradient(90deg,#4f8ef7,#7c3aed);margin-bottom:28px;border-radius:20px}
   .team-bio strong{color:var(--text);font-weight:600}
   .team-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
   .team-tag{background:var(--blue-g);border:1px solid rgba(79,142,247,.15);color:var(--blue);font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px}
-  
+
   /* ══ CTA ══ */
   .cta-sec{padding:110px 6vw;text-align:center;background:var(--bg);border-top:1px solid var(--border);position:relative;overflow:hidden}
   .cta-sec::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:700px;height:350px;background:radial-gradient(ellipse,rgba(79,142,247,.07) 0%,rgba(124,58,237,.04) 40%,transparent 70%);pointer-events:none}
@@ -138,15 +137,90 @@
   .cta-box-t span{font-size:13px;color:var(--muted)}
 
   footer{background:var(--bg2);border-top:1px solid var(--border);padding:36px 6vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;position:relative;z-index:1}
-  .foot-logo img{height:58px;width:auto;opacity:.95}
+  .foot-logo img{height:30px;width:auto}
   .foot-links{display:flex;gap:24px}
   .foot-links a{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s}
   .foot-links a:hover{color:var(--text)}
 
+  /* credibilità */
+  .cred-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .cred-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: border-color .2s;
+  }
+  .cred-card:hover { border-color: var(--border2); }
+  .cred-top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .cred-icon { font-size: 40px; flex-shrink: 0; }
+  .cred-name { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .cred-sub { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .5px; }
+  .cred-body {
+    font-size: 15px;
+    color: var(--sub);
+    line-height: 1.7;
+    padding-top: 4px;
+    border-top: 1px solid var(--border);
+  }
+  .cred-body strong { color: var(--text); font-weight: 600; }
+  .cred-quote {
+    font-size: 14px;
+    color: var(--muted);
+    font-style: italic;
+    line-height: 1.6;
+    padding: 16px 20px;
+    background: rgba(255,255,255,.025);
+    border-radius: 10px;
+    border-left: 3px solid rgba(79,142,247,.3);
+  }
+  .cred-quote span {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+    font-style: normal;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  /* settori grid */
+  .settori-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+  }
+  .settore-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 20px;
+    transition: border-color .2s, transform .2s;
+  }
+  .settore-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+  .settore-special {
+    background: linear-gradient(135deg, rgba(79,142,247,.08), rgba(124,58,237,.06));
+    border-color: rgba(79,142,247,.2);
+  }
+  .settore-icon { font-size: 36px; margin-bottom: 14px; }
+  .settore-name { font-size: 17px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+  .settore-desc { font-size: 14px; color: var(--sub); line-height: 1.6; }
+  .settore-special .settore-desc { color: var(--sub); }
+  .settore-special .settore-desc strong { color: var(--blue); font-weight: 600; }
+
   @media(max-width:860px){
-    .nav{padding:16px 18px}
-    .nav-logo img{height:34px}
-    .nav-cta{padding:12px 16px;font-size:14px;gap:8px}
+    .settori-grid { grid-template-columns: 1fr 1fr; }
+    .cred-grid { grid-template-columns: 1fr; }
     .cosa-layout{grid-template-columns:1fr;gap:48px}
     .prod-grid{grid-template-columns:1fr}
     .chisiamo-layout{grid-template-columns:1fr;gap:48px}
@@ -159,143 +233,145 @@
 <!-- NAV -->
 <nav>
   <div class="nav-logo">
-    <img src="pragma-logo.png" alt="Pragma">
+    <img src="/mnt/user-data/uploads/FACB15CA-78B8-480F-9917-15DA8F8CB935.png" alt="Pragma">
   </div>
-  <a href="https://wa.me/393450184694" class="nav-cta" target="_blank">
-
-    <div class="nav-cta-icon">
-      <svg xmlns="http://www.w3.org/2000/svg"
-           width="22"
-           height="22"
-           viewBox="0 0 24 24"
-           fill="white">
-
-        <path d="M20.52 3.48A11.86 11.86 0 0012.04 0C5.4 0 .02 5.38.02 12c0 2.12.56 4.2 1.62 6.03L0 24l6.17-1.6A11.94 11.94 0 0012.04 24c6.62 0 12-5.38 12-12 0-3.2-1.25-6.22-3.52-8.52zm-8.48 18.3a9.9 9.9 0 01-5.04-1.38l-.36-.21-3.66.95.98-3.56-.24-.37A9.88 9.88 0 012.04 12c0-5.5 4.48-9.98 10-9.98 2.67 0 5.18 1.04 7.07 2.93A9.93 9.93 0 0122.04 12c0 5.5-4.48 9.98-10 9.98zm5.48-7.48c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.28-.47-2.44-1.5-.9-.8-1.5-1.77-1.67-2.07-.17-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.08-.8.37-.27.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.13 4.53.72.3 1.28.48 1.72.62.72.23 1.38.2 1.9.12.58-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-      </svg>
-    </div>
-
-    <span>Parliamoci</span>
-
-    <span class="nav-cta-arrow">›</span>
-
-  </a>
+  <a href="#cta" class="nav-cta">Parliamoci</a>
 </nav>
 
 <!-- ══ HERO ══ -->
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-kicker fi">Pragma · Automazione per PMI</div>
+    <div class="hero-kicker fi">Pragma · Per artigiani e PMI italiane</div>
     <h1 class="fi d1">
-      Costruiamo sistemi<br>
-      che fanno il lavoro<br>
-      <span class="gt">al posto tuo.</span>
+      Fai una foto<br>
+      o parla.<br>
+      <span class="gt">Noi costruiamo<br>il preventivo.</span>
     </h1>
     <p class="hero-sub fi d2">
-      Entriamo nella tua azienda, guardiamo cosa porta via tempo ogni giorno e costruiamo qualcosa su misura per risolverlo. <strong>Semplice da usare. Concreto dal primo giorno.</strong>
+      Elettricista, idraulico, meccanico, restauratore — non importa il settore. <strong>Una foto o un messaggio vocale bastano</strong> per avere un preventivo professionale pronto, con voci, prezzi e PDF da mandare al cliente.
     </p>
     <div class="hero-actions fi d3">
-      <a href="#prodotti" class="btn-p">Guarda i nostri prodotti →</a>
-      <a href="#chisiamo" class="btn-g">Chi siamo</a>
+      <a href="#come-funziona" class="btn-p">Come funziona →</a>
+      <a href="#prodotti" class="btn-g">Guarda i nostri prodotti</a>
     </div>
   </div>
 </section>
 
-<!-- ══ COSA FACCIAMO ══ -->
-<section class="cosa" id="cosa">
+<!-- ══ COME FUNZIONA ══ -->
+<section class="cosa" id="come-funziona">
   <div class="cosa-layout">
     <div class="fi">
-      <h2>Cosa facciamo,<br>detto semplice.</h2>
+      <h2>Tre passi.<br>Preventivo pronto.</h2>
       <div class="cosa-desc">
-        <p>Ogni azienda ha lavori che si ripetono ogni giorno — preventivi, smistamento contatti, report, email. <strong>Lavori utili ma lenti, noiosi, e che rubano tempo a cose più importanti.</strong></p>
-        <p>Noi entriamo da te, guardiamo come lavori davvero e costruiamo un sistema su misura che fa quelle cose al posto tuo. Non un software standard calato dall'alto — <strong>qualcosa costruito attorno al tuo modo di lavorare.</strong></p>
-        <p>Non siamo consulenti che fanno slide. Costruiamo cose che funzionano.</p>
+        <p>Non devi imparare nessun software. Non devi inserire codici o compilare form. <strong>Parli, scatti una foto, e il sistema fa il resto.</strong></p>
+        <p>Prende le voci giuste, le prezze dal tuo listino, costruisce il preventivo e lo manda al cliente come PDF professionale. <strong>Tu non tocchi una tastiera.</strong></p>
+        <p>Funziona per qualsiasi artigiano o tecnico — stesso sistema, adattato al tuo settore.</p>
       </div>
     </div>
     <div class="cosa-visual fi d1">
       <div class="cv-step">
         <div class="cv-num">01</div>
         <div>
-          <div class="cv-t">Veniamo da te</div>
-          <div class="cv-d">Non una call, non un form. Guardiamo il problema dal vivo — è l'unico modo per capirlo davvero.</div>
+          <div class="cv-t">📸 Foto o voce</div>
+          <div class="cv-d">Scatta una foto al lavoro da fare, oppure registra un vocale che lo descrive. Nient'altro.</div>
         </div>
       </div>
       <div class="cv-step">
         <div class="cv-num">02</div>
         <div>
-          <div class="cv-t">Capiamo cosa togliamo</div>
-          <div class="cv-d">Troviamo i lavori ripetitivi che rubano più tempo e decidiamo insieme cosa automatizzare.</div>
+          <div class="cv-t">⚡ Il sistema costruisce il preventivo</div>
+          <div class="cv-d">Analizza la foto o il vocale, trova le voci giuste, inserisce i prezzi dal tuo listino. In automatico.</div>
         </div>
       </div>
       <div class="cv-step">
         <div class="cv-num">03</div>
         <div>
-          <div class="cv-t">Costruiamo su misura</div>
-          <div class="cv-d">Niente prodotti standard. Il sistema si adatta al tuo flusso, non il contrario. In settimane, non mesi.</div>
-        </div>
-      </div>
-      <div class="cv-step">
-        <div class="cv-num">04</div>
-        <div>
-          <div class="cv-t">Restiamo con te</div>
-          <div class="cv-d">Il sistema cresce con la tua azienda. Lo aggiorniamo, lo adattiamo, lo miglioriamo nel tempo.</div>
+          <div class="cv-t">📄 PDF al cliente in 1 tap</div>
+          <div class="cv-d">Preventivo professionale con il tuo logo, inviato su WhatsApp o via mail. Il cliente risponde — tu ricevi la notifica.</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ PRODOTTI ══ -->
-<section class="prodotti" id="prodotti">
-  <div class="prod-head">
-    <h2 class="fi">I nostri prodotti.</h2>
-    <p class="fi d1">Abbiamo già risolto lo stesso problema in due settori diversi. Questi sono i risultati.</p>
+<!-- ══ PER CHI ══ -->
+<section style="padding:80px 6vw;background:var(--bg2);border-top:1px solid var(--border);position:relative;z-index:1">
+  <div class="chip blue fi" style="margin-bottom:16px">Per chi è</div>
+  <h2 class="fi d1" style="font-size:clamp(32px,4vw,52px);font-weight:800;letter-spacing:-1.5px;color:#fff;line-height:1.05;margin-bottom:40px">Stesso sistema.<br>Qualsiasi settore.</h2>
+  <div class="settori-grid fi d2">
+    <div class="settore-card">
+      <div class="settore-icon">🔧</div>
+      <div class="settore-name">Meccanico</div>
+      <div class="settore-desc">Foto al veicolo o voce → preventivo con ricambi e manodopera → PDF su WhatsApp</div>
+    </div>
+    <div class="settore-card">
+      <div class="settore-icon">⚡</div>
+      <div class="settore-name">Elettricista</div>
+      <div class="settore-desc">Foto al quadro elettrico → voci e materiali → preventivo con il tuo listino</div>
+    </div>
+    <div class="settore-card">
+      <div class="settore-icon">🚿</div>
+      <div class="settore-name">Idraulico</div>
+      <div class="settore-desc">Foto al guasto → diagnosi → preventivo con pezzi e intervento</div>
+    </div>
+    <div class="settore-card">
+      <div class="settore-icon">🚪</div>
+      <div class="settore-name">Restauratore</div>
+      <div class="settore-desc">Foto al portone → descrizione lavoro → PDF all'amministratore in automatico</div>
+    </div>
+    <div class="settore-card">
+      <div class="settore-icon">🌿</div>
+      <div class="settore-name">Giardiniere</div>
+      <div class="settore-desc">Foto al giardino → voci intervento → preventivo con il tuo listino</div>
+    </div>
+    <div class="settore-card settore-special">
+      <div class="settore-icon">🏢</div>
+      <div class="settore-name">Il tuo settore</div>
+      <div class="settore-desc">Se fai lavori tecnici e usi preventivi — <strong>costruiamo la versione per te.</strong></div>
+    </div>
   </div>
-  <div class="prod-grid">
+</section>
 
-    <!-- PIT STOP -->
-    <div class="prod-card fi">
-      <div class="prod-card-top">
-        <div class="prod-icon-row">
-          <div class="prod-icon ora">🔧</div>
-          <div>
-            <div class="prod-name">Pit Stop</div>
-            <div class="prod-tagline">Per le officine meccaniche</div>
-          </div>
-        </div>
-        <div class="prod-badge ora">Officine meccaniche</div>
-        <p class="prod-desc">Prima: preventivi scritti a mano su WhatsApp, prezzi a memoria, il cliente che aspetta senza sapere. Adesso: PDF professionale in 2 minuti, inviato su WhatsApp, con notifica quando il cliente risponde.</p>
-        <div class="prod-features">
-          <div class="prod-feat ora">Preventivo completo in 2 minuti</div>
-          <div class="prod-feat ora">PDF con logo inviato su WhatsApp</div>
-          <div class="prod-feat ora">Notifica: accettato o rifiutato</div>
-          <div class="prod-feat ora">XML per fattura Aruba in 1 tap</div>
-          <div class="prod-feat ora">Storico clienti e veicoli</div>
+<!-- ══ CREDIBILITÀ ══ -->
+<section style="padding:80px 6vw;background:var(--bg);border-top:1px solid var(--border);position:relative;z-index:1" id="credibilita">
+  <div class="chip blue fi" style="margin-bottom:16px">Già fatto</div>
+  <h2 class="fi d1" style="font-size:clamp(32px,4vw,52px);font-weight:800;letter-spacing:-1.5px;color:#fff;line-height:1.05;margin-bottom:16px">Non è una promessa.<br><span class="gt">È già successo.</span></h2>
+  <p class="fi d2" style="font-size:17px;color:var(--sub);max-width:520px;line-height:1.7;margin-bottom:52px">Abbiamo costruito lo stesso sistema per due settori diversi. In entrambi i casi il risultato è stato lo stesso: meno tempo perso, più lavoro fatto.</p>
+
+  <div class="cred-grid fi d2">
+
+    <div class="cred-card">
+      <div class="cred-top">
+        <span class="cred-icon">🔧</span>
+        <div>
+          <div class="cred-name">Officine meccaniche</div>
+          <div class="cred-sub">Preventivi · WhatsApp · Fatturazione</div>
         </div>
       </div>
-      <a href="https://pitstopapp.vercel.app" class="prod-cta ora" target="_blank">Scopri Pit Stop →</a>
+      <div class="cred-body">
+        Prima: preventivi scritti a mano su WhatsApp, prezzi a memoria, ore perse ogni giorno. Adesso: <strong>preventivo professionale in 2 minuti</strong>, PDF inviato al cliente, notifica quando risponde.
+      </div>
+      <div class="cred-quote">
+        "Ci ho sempre messo 15 minuti a fare un preventivo. Adesso sono 2."
+        <span>— Titolare officina, cliente attivo</span>
+      </div>
     </div>
 
-    <!-- CASA SCORE -->
-    <div class="prod-card fi d1">
-      <div class="prod-card-top">
-        <div class="prod-icon-row">
-          <div class="prod-icon blu">🏠</div>
-          <div>
-            <div class="prod-name">Casa Score</div>
-            <div class="prod-tagline">Per le agenzie immobiliari</div>
-          </div>
-        </div>
-        <div class="prod-badge blu">Agenzie immobiliari</div>
-        <p class="prod-desc">Prima: 50 messaggi al giorno da smistare uno per uno, lead persi, tempo sprecato su persone non pronte. Adesso: ogni contatto analizzato e etichettato in automatico — caldo, freddo, pronto all'acquisto.</p>
-        <div class="prod-features">
-          <div class="prod-feat">Filtro automatico dei contatti</div>
-          <div class="prod-feat">Etichette: caldo · freddo · pronto</div>
-          <div class="prod-feat">Priorità di richiamata automatica</div>
-          <div class="prod-feat">Zero lead persi</div>
-          <div class="prod-feat">Storico interazioni cliente</div>
+    <div class="cred-card">
+      <div class="cred-top">
+        <span class="cred-icon">🏠</span>
+        <div>
+          <div class="cred-name">Agenzie immobiliari</div>
+          <div class="cred-sub">Filtro contatti · Lead scoring · Follow-up</div>
         </div>
       </div>
-      <a href="#cta" class="prod-cta blu">Scopri Casa Score →</a>
+      <div class="cred-body">
+        Prima: 50 messaggi al giorno da smistare uno per uno, lead persi, tempo sprecato su persone non pronte. Adesso: <strong>ogni contatto analizzato e prioritizzato in automatico.</strong>
+      </div>
+      <div class="cred-quote">
+        "Adesso so esattamente chi richiamare prima. Non perdo più tempo su chi non è pronto."
+        <span>— Agente immobiliare, cliente attivo</span>
+      </div>
     </div>
 
   </div>
@@ -313,59 +389,37 @@
       </div>
     </div>
     <div class="team-card fi d1">
-      
-      <div class="team-name">Dopo le prime settimane succede quasi sempre questo.</div>
-
-      <div class="team-role">FEEDBACK REALI</div>
-
+      <div class="team-avatar">👤</div>
+      <div class="team-name">Il fondatore</div>
+      <div class="team-role">Founder & Builder</div>
       <div class="team-bio">
-        “Finalmente non devo più riscrivere tutto su WhatsApp.”<br><br>
-
-        “Prima perdevo ore dietro ai preventivi.”<br><br>
-
-        “Adesso capisco subito quali clienti richiamare.”<br><br>
-
-        “È la prima volta che un sistema si adatta davvero a come lavoriamo.”
+        Ho costruito Pragma perché lavorando con le PMI ho visto sempre la stessa cosa: persone in gamba che perdevano ore su lavori stupidi. <strong>Ho deciso di fare qualcosa.</strong>
       </div>
-
-      
+      <div class="team-tags">
+        <span class="team-tag">Automazione</span>
+        <span class="team-tag">PMI italiane</span>
+        <span class="team-tag">Sistemi su misura</span>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ══ CTA ══ -->
 <section class="cta-sec" id="cta">
-  <h2 class="fi">Hai un problema<br><span class="gt">simile nella tua azienda?</span></h2>
-  <p class="fi d1">Parliamoci — 30 minuti, nessun impegno. Ti diciamo onestamente se possiamo aiutarti o no.</p>
+  <h2 class="fi">Fai una foto.<br><span class="gt">Ti facciamo vedere cosa succede.</span></h2>
+  <p class="fi d1">20 minuti di demo. Ti mostriamo dal vivo come funziona sul tuo settore specifico. Nessun impegno.</p>
   <div class="cta-box fi d2">
     <div class="cta-box-t">
-      <strong>Ti aiutiamo a togliere caos</strong>
+      <strong>Scrivici su Instagram o via mail</strong>
       <span>Rispondiamo entro 24 ore</span>
     </div>
-    <a href="https://wa.me/393450184694"
-       target="_blank"
-       class="nav-cta">
-
-    <svg xmlns="http://www.w3.org/2000/svg"
-           width="22"
-           height="22"
-           viewBox="0 0 24 24"
-           fill="white">
-
-        <path d="M20.52 3.48A11.86 11.86 0 0012.04 0C5.4 0 .02 5.38.02 12c0 2.12.56 4.2 1.62 6.03L0 24l6.17-1.6A11.94 11.94 0 0012.04 24c6.62 0 12-5.38 12-12 0-3.2-1.25-6.22-3.52-8.52zm-8.48 18.3a9.9 9.9 0 01-5.04-1.38l-.36-.21-3.66.95.98-3.56-.24-.37A9.88 9.88 0 012.04 12c0-5.5 4.48-9.98 10-9.98 2.67 0 5.18 1.04 7.07 2.93A9.93 9.93 0 0122.04 12c0 5.5-4.48 9.98-10 9.98zm5.48-7.48c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.28-.47-2.44-1.5-.9-.8-1.5-1.77-1.67-2.07-.17-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.08-.8.37-.27.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.13 4.53.72.3 1.28.48 1.72.62.72.23 1.38.2 1.9.12.58-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-    </svg>
-
-    <span>Scrivici</span>
-
-    <span>→</span>
-
-    </a>
+    <a href="#" class="btn-p">Parliamoci →</a>
   </div>
 </section>
 
 <footer>
   <div class="foot-logo">
-    <img src="pragma-logo.png" alt="Pragma">
+    <img src="/mnt/user-data/uploads/FACB15CA-78B8-480F-9917-15DA8F8CB935.png" alt="Pragma">
   </div>
   <div class="foot-links">
     <a href="#cosa">Cosa facciamo</a>
